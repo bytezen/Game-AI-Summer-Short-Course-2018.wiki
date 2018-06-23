@@ -1,5 +1,5 @@
   * [Home](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Home)
-  * [Installation](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/)
+  * [Getting Started](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Getting-Started)
   * [Units](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units)
     * [Math Physics Primer](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Math-Physics-Primer)
     * [Finite State Machines](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Finite-State-Machines)
