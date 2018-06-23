@@ -43,4 +43,3 @@ It actually turns out that velocity is even better than speed because we have 4 
 3. perpendicular component 1 (conventionally we call this the x component)
 4. perpendicular component 2 (conventionally we call this the y component)
 
-
