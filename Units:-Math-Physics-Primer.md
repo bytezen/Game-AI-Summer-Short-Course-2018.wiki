@@ -1,5 +1,7 @@
 ### Where am: Cartesian Coordinates
 
+Cartesian Coordinates allow us to solve space problems (geometry) using algebra.  They also allow us to visualize algebraic relationships (equations) using pictures and shapes (geometry).
+
 Coordinates are measured __from__ some location.  
 The origin or starting point.  
 _soccer example. 3 locations measured from each goal and the center of the pitch_   
