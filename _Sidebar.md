@@ -11,7 +11,6 @@
 
   * [Units](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units)
     * [Math Physics Primer](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Math-Physics-Primer)
-
     * [Finite State Machines](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Finite-State-Machines)
     * [Steering Behaviors](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Steering-Behaviors)
     * [Simple Soccer](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Simple-Soccer)
