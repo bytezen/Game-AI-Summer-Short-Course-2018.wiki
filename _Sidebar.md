@@ -1,8 +1,9 @@
   * [Home](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Home)
   * [Getting Started](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Getting-Started)
+    * [Windows Installation](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Getting-Started#Windows-Installation)
   * [Units](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units)
     * [Math Physics Primer](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Math-Physics-Primer)
-      *[Windows Installation](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Math-Physics-Primer#Windows-Installation)
+
     * [Finite State Machines](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Finite-State-Machines)
     * [Steering Behaviors](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Steering-Behaviors)
     * [Simple Soccer](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Simple-Soccer)
