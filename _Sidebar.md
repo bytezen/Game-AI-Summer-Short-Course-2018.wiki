@@ -1,6 +1,9 @@
   * [Home](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Home)
   * [Getting Started](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Getting-Started)
-    * [Windows Installation](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Getting-Started#Windows-Installation)
+    * [Windows Installation](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Getting-Started#windows-wnstallation)
+    * [Mac OS Installation](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Getting-Started#mac-os-installation)
+    * [Linux Installation](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Getting-Started#linux-installation)
+
   * [Units](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units)
     * [Math Physics Primer](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Math-Physics-Primer)
 
