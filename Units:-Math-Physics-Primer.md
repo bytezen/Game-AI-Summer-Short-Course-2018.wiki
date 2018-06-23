@@ -2,24 +2,27 @@
 
 Coordinates are measured __from__ some location.  
 The origin or starting point.  
-_Example with 2 different origins and 2 different resulting locations._   
+_soccer example. 3 locations measured from each goal and the center of the pitch_   
 So we need to know where we are measuring the point from.  
 We need to know the origin.  
-
 
 ### How far am I from home: Distance 
 
 Ok, we can plot our location now.  
-How far are we from that location?  
+How far are we from that location?   
+
+### How do I get home: (Component Vectors)
+
 Do you know the pythagorean theorem? If we can break down our location into 2 directions that are perpendicular then we can use the pythagorean theorem to find out how far from home we are.  
 What are perpendicular directions? How about a compass! (_insert image of compass_) . 
 So now we can give you a location by telling you how many steps (or how far to go in a direction )
 _ e.g 10 steps North, 15 steps West . 
- 
 
 ### How did I get here: (Position Vectors)
+Alright we can draw a line from the origin to where we are.  
+That is called a position vector.  
+It is important to recognize that vectors can move. Look at our example. Each of the positions on the pitch can be represented by the same vector. Just move the vector to a different location and you get a different position.  This flexibility of vectors is going to come in very handy!
 
-### How do I get home: (Component Vectors)
 
 ### How do I get home (lazy version) : Heading
 
