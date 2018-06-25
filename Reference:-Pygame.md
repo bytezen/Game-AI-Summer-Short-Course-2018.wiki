@@ -1,4 +1,5 @@
 ## Pygame Quick Start Reference:
+(see [Invent With Python](http://inventwithpython.com) for more information)
 
 1. Initialize
 
