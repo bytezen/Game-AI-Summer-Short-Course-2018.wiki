@@ -1,0 +1,15 @@
+## Pygame Quick Start Reference:
+
+1. Initialize
+
+2. Drawing Images to the screen
+
+3. Background on the screen
+
+4. Updating the screen
+
+5. Animation FPS call
+
+6. Link to Boilerplate getting started code
+
+
