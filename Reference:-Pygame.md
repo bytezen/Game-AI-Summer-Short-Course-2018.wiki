@@ -3,6 +3,10 @@
 
 1. Initialize
 
+1. Colors
+  * HTML color names
+  * RGB numbers
+
 2. Drawing Images to the screen
 
 3. Background on the screen
