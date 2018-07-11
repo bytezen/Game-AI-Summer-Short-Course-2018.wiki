@@ -11,7 +11,7 @@
 
   * [Units](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units)
     * Math Physics Primer
-       * [Vectors: Introduction](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Units%3A-Math-Physics-Primer%3A-Vectors:-Introduction)
+       * [Vectors: Introduction](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Vectors_Introduction)
        * Vectors: Operations
         
        * Physics: Introduction
