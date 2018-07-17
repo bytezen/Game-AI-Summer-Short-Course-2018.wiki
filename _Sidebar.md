@@ -15,7 +15,7 @@
 
   * Reference
     * [Pygame Zero](http://pygame-zero.readthedocs.io/en/stable/)
-    * [Pygame](https://github.com/bytezen/Game-AI-Summer-Short-Course-2018/wiki/Reference%3A-Pygame)
+    * [Pygame](https://www.pygame.org/docs/)
     
 
 
