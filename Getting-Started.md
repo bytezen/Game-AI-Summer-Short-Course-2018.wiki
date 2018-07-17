@@ -9,6 +9,7 @@ There are installation guides for Windows, Mac, and Linux operating systems for 
 
 Following are installation and setup tips for different platforms based on my experiences.
 
+----
 ## Windows Installation
 #### 1. Install Python 3.7 
 * [Python Official Site](http://python.org/download)
