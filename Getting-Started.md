@@ -1,14 +1,15 @@
 ## Tools 
 This course requires the following tools to be installed:
-* Python 3
-* Pygame 1.9+
-* Optional: Github Desktop client (if you would like to be able to easily checkout the code examples)
+* [Python 3](https://www.python.org/downloads/)
+* [Pygame 1.9+](https://www.pygame.org/wiki/GettingStarted#Pygame%20Installation)
+* [Pgzero](http://pygame-zero.readthedocs.io/en/stable/installation.html)
+* Optional: [Github Desktop client](https://desktop.github.com/) (if you would like to be able to easily checkout the code examples)
 
-There are easy to follow Windows, Mac, and Linux installation instructions for each of these packages on line.  The Windows installation can be a little tricky, but I have had success with the steps listed below.
+There are installation guides for Windows, Mac, and Linux operating systems for each of these packages on line.  I have found that the installations can be a bit tricky, so following are some Windows and OSX specific tips. I have not installed on Linux so you will have to follow the appropriate installation guides from the sites above to install on Linux variants.
 
-Following are links to installation and setup instructions for different platforms.
+Following are installation and setup tips for different platforms based on my experiences.
 
-### Windows Installation
+## Windows Installation
 #### 1. Install Python 3.7 
 * [Python Official Site](http://python.org/download)
 * Download the 32 bit version
@@ -28,26 +29,14 @@ Following are links to installation and setup instructions for different platfor
 #### 3. Install pgzero.
 * You should now be able to install Pygame Zero by typing: ```pip install pgzero```
 
-#### Python
 
-#### Pygame
-
-#### Github
 
 --
-### Mac OS Installation
+## Mac OS Installation
+#### 1. Install Python
+Depending on your setup this may take several steps. The good news is that it is easy, in my experience. Simply follow the steps on this [blog post](https://docs.python-guide.org/starting/install3/osx/)
 
-#### Python
+#### 2. Install pgzero
+Now that you have installed python3 it should be very easy to install pgzero
+* Open a terminal window
 
-#### Pygame
-
-#### Github
-
---
-### Linux Installation
-
-#### Python
-
-#### Pygame
-
-#### Github
