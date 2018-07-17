@@ -30,8 +30,7 @@ Following are installation and setup tips for different platforms based on my ex
 * You should now be able to install Pygame Zero by typing: ```pip install pgzero```
 
 
-
---
+----
 ## Mac OS Installation
 #### 1. Install Python
 Depending on your setup this may take several steps. The good news is that it is easy, in my experience. Simply follow the steps on this [blog post](https://docs.python-guide.org/starting/install3/osx/)
